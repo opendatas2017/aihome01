@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-17",
+  "source": "fresh",
+  "question": "How many people were killed when a bus fell off a bridge over the Las Vacas River in Guatemala City on February 10, 2025?",
+  "answer": "at least 55",
+  "evidence": "February 10 – A bus falls off a bridge over the Las Vacas River in Guatemala City, Guatemala, killing at least 55 people, and seriously injuring 9 others.",
+  "page": "2025",
+  "url": "https://en.wikipedia.org/wiki/2025"
+ },
+ "answer": "FINAL: 12",
+ "parsed": "12",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

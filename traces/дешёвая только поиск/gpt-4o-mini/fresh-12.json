@@ -1,0 +1,180 @@
+{
+ "task": {
+  "id": "fresh-12",
+  "source": "fresh",
+  "question": "What is the number of children receiving support for special educational needs and disabilities in the United Kingdom in January 2026?",
+  "answer": "700,000",
+  "evidence": "The number of children getting support for special educational needs and disabilities has increased by 12% between January 2025 and January 2026, UK government figures indicate, with 700,000 children now receiving help.",
+  "page": "2026 in the United Kingdom",
+  "url": "https://en.wikipedia.org/wiki/2026_in_the_United_Kingdom"
+ },
+ "answer": "На данный момент нет точных данных о количестве детей, получающих поддержку для специальных образовательных потребностей и инвалидности в Великобритании в январе 2026 года. Однако, статистика по этим вопросам обычно обновляется раз в году, и для получения актуальных данных следует обратиться к официальным источникам или учебным заведениям, занимающимся сбором таких статистических данных.\n\nFINAL: Данные недоступны.",
+ "parsed": "Данные недоступны.",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 9,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Сначала найди статью через web_search или ddg_search, затем при необходимости читай тело статьи через page_find(title, keywords). Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для фактов — короткая фраза дословно как в источнике."
+  },
+  {
+   "role": "user",
+   "content": "What is the number of children receiving support for special educational needs and disabilities in the United Kingdom in January 2026?"
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"number of children receiving support for special educational needs and disabilities in the United Kingdom January 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_srPJbpSEgqdRFR7RjAjwt4JD",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_srPJbpSEgqdRFR7RjAjwt4JD",
+   "content": "[Special education in the United Kingdom] (en.wikipedia.org) Special education in the United Kingdom, as an aspect of education, is a devolved matter, with each of the countries of the United Kingdom having separate systems under separate governments. The UK Government is responsible for England, whilst the Scottish Government, the Welsh Government and the Northern Ireland Executive are responsible for Scotland, Wales and Northern Ireland, respectively. Special education in Scotland is formally known as Additional Support Needs (ASN) or Additional Support for Learning (ASL) whereas in England it is usually referred to as 'Special educational needs' ('SEN'), or 'special educational needs and disabilities' ('SEND')."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"children receiving support for special educational needs and disabilities in the UK January 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_pf9zGKm84lXUMt8GOwxkqNg0",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_pf9zGKm84lXUMt8GOwxkqNg0",
+   "content": "[Special education] (en.wikipedia.org) Special education (also called SPED, special ed, aided education, alternative provision, exceptional student education, or special day class or SDC) is the practice of educating students in a way that accommodates their individual differences, disabilities, and special needs. This involves the individually planned and systematically monitored arrangement of teaching procedures, adapted equipment and materials, and accessible settings. These interventions are designed to help individuals with special needs achieve a higher level of personal self-sufficiency and success in school and in their community. This may not be available if the student were given only access to typical classroom education. Special education aims to provide accommodated education for students with disabilities such as learning disabilities or difficulties (such as dyslexia), communication disorders, emotional and behavioral disorders, physical disabilities (such as osteogenesis imperfecta, down syndrome, and muscular dystrophy), developmental disabilities (such as autism spectrum disorder, and intellectual disabilities) and other disabilities. Students with disabilities are likely to benefit from additional educational services such as different approaches to teaching, the use of technology, a specifically adapted teaching area, a resource room, or a separate classroom altogether. In the Western world, educators modify teaching methods, curriculum materials, and environments so that the maximum number of students are served in general education environments. Integration can reduce social stigmas and improve academic achievement for many students."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\": \"children with special educational needs and disabilities statistics UK 2026\", \"lang\": \"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_u9VtNrQKW3toPMVkyXzKgUkq",
+     "type": "function"
+    },
+    {
+     "function": {
+      "arguments": "{\"query\": \"how many children with special educational needs and disabilities in UK January 2026\", \"lang\": \"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_zWdtRtgLpwzUk333MvSicJTa",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_u9VtNrQKW3toPMVkyXzKgUkq",
+   "content": "[Special education] (en.wikipedia.org) Special education (also called SPED, special ed, aided education, alternative provision, exceptional student education, or special day class or SDC) is the practice of educating students in a way that accommodates their individual differences, disabilities, and special needs. This involves the individually planned and systematically monitored arrangement of teaching procedures, adapted equipment and materials, and accessible settings. These interventions are designed to help individuals with special needs achieve a higher level of personal self-sufficiency and success in school and in their community. This may not be available if the student were given only access to typical classroom education. Special education aims to provide accommodated education for students with disabilities such as learning disabilities or difficulties (such as dyslexia), communication disorders, emotional and behavioral disorders, physical disabilities (such as osteogenesis imperfecta, down syndrome, and muscular dystrophy), developmental disabilities (such as autism spectrum disorder, and intellectual disabilities) and other disabilities. Students with disabilities are likely to benefit from additional educational services such as different approaches to teaching, the use of technology, a specifically adapted teaching area, a resource room, or a separate classroom altogether. In the Western world, educators modify teaching methods, curriculum materials, and environments so that the maximum number of students are served in general education environments. Integration can reduce social stigmas and improve academic achievement for many students."
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_zWdtRtgLpwzUk333MvSicJTa",
+   "content": "[Special education] (en.wikipedia.org) Special education (also called SPED, special ed, aided education, alternative provision, exceptional student education, or special day class or SDC) is the practice of educating students in a way that accommodates their individual differences, disabilities, and special needs. This involves the individually planned and systematically monitored arrangement of teaching procedures, adapted equipment and materials, and accessible settings. These interventions are designed to help individuals with special needs achieve a higher level of personal self-sufficiency and success in school and in their community. This may not be available if the student were given only access to typical classroom education. Special education aims to provide accommodated education for students with disabilities such as learning disabilities or difficulties (such as dyslexia), communication disorders, emotional and behavioral disorders, physical disabilities (such as osteogenesis imperfecta, down syndrome, and muscular dystrophy), developmental disabilities (such as autism spectrum disorder, and intellectual disabilities) and other disabilities. Students with disabilities are likely to benefit from additional educational services such as different approaches to teaching, the use of technology, a specifically adapted teaching area, a resource room, or a separate classroom altogether. In the Western world, educators modify teaching methods, curriculum materials, and environments so that the maximum number of students are served in general education environments. Integration can reduce social stigmas and improve academic achievement for many students."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"current statistics children with special educational needs and disabilities UK 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_CO2f6kpqlNDC4N8U9NrcuyOM",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_CO2f6kpqlNDC4N8U9NrcuyOM",
+   "content": "[Special education] (en.wikipedia.org) Special education (also called SPED, special ed, aided education, alternative provision, exceptional student education, or special day class or SDC) is the practice of educating students in a way that accommodates their individual differences, disabilities, and special needs. This involves the individually planned and systematically monitored arrangement of teaching procedures, adapted equipment and materials, and accessible settings. These interventions are designed to help individuals with special needs achieve a higher level of personal self-sufficiency and success in school and in their community. This may not be available if the student were given only access to typical classroom education. Special education aims to provide accommodated education for students with disabilities such as learning disabilities or difficulties (such as dyslexia), communication disorders, emotional and behavioral disorders, physical disabilities (such as osteogenesis imperfecta, down syndrome, and muscular dystrophy), developmental disabilities (such as autism spectrum disorder, and intellectual disabilities) and other disabilities. Students with disabilities are likely to benefit from additional educational services such as different approaches to teaching, the use of technology, a specifically adapted teaching area, a resource room, or a separate classroom altogether. In the Western world, educators modify teaching methods, curriculum materials, and environments so that the maximum number of students are served in general education environments. Integration can reduce social stigmas and improve academic achievement for many students."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"number of children with special educational needs and disabilities in the UK 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_VdA2ObJ5PV7sYfKqc5nIPjDH",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_VdA2ObJ5PV7sYfKqc5nIPjDH",
+   "content": "[Special education] (en.wikipedia.org) Special education (also called SPED, special ed, aided education, alternative provision, exceptional student education, or special day class or SDC) is the practice of educating students in a way that accommodates their individual differences, disabilities, and special needs. This involves the individually planned and systematically monitored arrangement of teaching procedures, adapted equipment and materials, and accessible settings. These interventions are designed to help individuals with special needs achieve a higher level of personal self-sufficiency and success in school and in their community. This may not be available if the student were given only access to typical classroom education. Special education aims to provide accommodated education for students with disabilities such as learning disabilities or difficulties (such as dyslexia), communication disorders, emotional and behavioral disorders, physical disabilities (such as osteogenesis imperfecta, down syndrome, and muscular dystrophy), developmental disabilities (such as autism spectrum disorder, and intellectual disabilities) and other disabilities. Students with disabilities are likely to benefit from additional educational services such as different approaches to teaching, the use of technology, a specifically adapted teaching area, a resource room, or a separate classroom altogether. In the Western world, educators modify teaching methods, curriculum materials, and environments so that the maximum number of students are served in general education environments. Integration can reduce social stigmas and improve academic achievement for many students."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"UK children with special educational needs and disabilities statistics 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_0rTiIZgB5LzIfdxKZhDVsyng",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_0rTiIZgB5LzIfdxKZhDVsyng",
+   "content": "[Special education] (en.wikipedia.org) Special education (also called SPED, special ed, aided education, alternative provision, exceptional student education, or special day class or SDC) is the practice of educating students in a way that accommodates their individual differences, disabilities, and special needs. This involves the individually planned and systematically monitored arrangement of teaching procedures, adapted equipment and materials, and accessible settings. These interventions are designed to help individuals with special needs achieve a higher level of personal self-sufficiency and success in school and in their community. This may not be available if the student were given only access to typical classroom education. Special education aims to provide accommodated education for students with disabilities such as learning disabilities or difficulties (such as dyslexia), communication disorders, emotional and behavioral disorders, physical disabilities (such as osteogenesis imperfecta, down syndrome, and muscular dystrophy), developmental disabilities (such as autism spectrum disorder, and intellectual disabilities) and other disabilities. Students with disabilities are likely to benefit from additional educational services such as different approaches to teaching, the use of technology, a specifically adapted teaching area, a resource room, or a separate classroom altogether. In the Western world, educators modify teaching methods, curriculum materials, and environments so that the maximum number of students are served in general education environments. Integration can reduce social stigmas and improve academic achievement for many students."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"how many children with special educational needs in UK January 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_abJcWeug17unm6Qb5LqJpq8O",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_abJcWeug17unm6Qb5LqJpq8O",
+   "content": "[Special education in the United Kingdom] (en.wikipedia.org) Special education in the United Kingdom, as an aspect of education, is a devolved matter, with each of the countries of the United Kingdom having separate systems under separate governments. The UK Government is responsible for England, whilst the Scottish Government, the Welsh Government and the Northern Ireland Executive are responsible for Scotland, Wales and Northern Ireland, respectively. Special education in Scotland is formally known as Additional Support Needs (ASN) or Additional Support for Learning (ASL) whereas in England it is usually referred to as 'Special educational needs' ('SEN'), or 'special educational needs and disabilities' ('SEND')."
+  },
+  {
+   "role": "user",
+   "content": "Инструменты больше недоступны. Ответь по тому, что уже известно, последней строкой FINAL: <ответ>."
+  },
+  {
+   "content": "На данный момент нет точных данных о количестве детей, получающих поддержку для специальных образовательных потребностей и инвалидности в Великобритании в январе 2026 года. Однако, статистика по этим вопросам обычно обновляется раз в году, и для получения актуальных данных следует обратиться к официальным источникам или учебным заведениям, занимающимся сбором таких статистических данных.\n\nFINAL: Данные недоступны.",
+   "role": "assistant"
+  }
+ ]
+}

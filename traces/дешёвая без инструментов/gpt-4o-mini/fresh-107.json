@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-107",
+  "source": "fresh",
+  "question": "What event occurs in Benin on January 11, 2026?",
+  "answer": "2026 Beninese parliamentary election",
+  "evidence": "January 11 – The 2026 Beninese parliamentary election is held.",
+  "page": "2026",
+  "url": "https://en.wikipedia.org/wiki/2026"
+ },
+ "answer": "FINAL: Presidential election",
+ "parsed": "Presidential election",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-65",
+  "source": "fresh",
+  "question": "How many people were killed in the bus accident in São José da Tapera, Alagoas, in February 2026?",
+  "answer": "16",
+  "evidence": "3 February – A bus veers off a road and overturns in São José da Tapera, Alagoas, killing 16 people.",
+  "page": "2026 in Brazil",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Brazil"
+ },
+ "answer": "FINAL: N/A",
+ "parsed": "N/A",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-95",
+  "source": "fresh",
+  "question": "Which country won the 2026 Men's T20 World Cup in cricket?",
+  "answer": "India",
+  "evidence": "8 March – India beat New Zealand in the final match and win the 2026 Men's T20 World Cup in cricket.",
+  "page": "2026 in India",
+  "url": "https://en.wikipedia.org/wiki/2026_in_India"
+ },
+ "answer": "FINAL: Not yet determined",
+ "parsed": "Not yet determined",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

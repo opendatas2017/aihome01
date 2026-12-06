@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-18",
+  "source": "fresh",
+  "question": "Who was elected President of Greece by the Hellenic Parliament on February 12, 2025?",
+  "answer": "Konstantinos Tasoulas",
+  "evidence": "February 12 – Konstantinos Tasoulas is elected President of Greece by the Hellenic Parliament after four rounds in the 2025 Greek presidential election.",
+  "page": "2025",
+  "url": "https://en.wikipedia.org/wiki/2025"
+ },
+ "answer": "FINAL: Data not available",
+ "parsed": "Data not available",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

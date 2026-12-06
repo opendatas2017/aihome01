@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-6",
+  "source": "fresh",
+  "question": "Какой номер члена БРИКС стала Индонезия 6 января 2025 года?",
+  "answer": "десятым",
+  "evidence": "6 января — Индонезия стала десятым членом БРИКС.",
+  "page": "2025 год",
+  "url": "https://ru.wikipedia.org/wiki/2025_год"
+ },
+ "answer": "FINAL: 6",
+ "parsed": "6",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

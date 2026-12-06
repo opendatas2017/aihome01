@@ -1,0 +1,87 @@
+{
+ "task": {
+  "id": "fresh-16",
+  "source": "fresh",
+  "question": "In ice hockey, which team won their first Walter Cup on May 20, 2026?",
+  "answer": "Montreal Victoire",
+  "evidence": "May 20: The Montreal Victoire defeat the Ottawa Charge three games to one in the 2026 Walter Cup Finals to win their first Walter Cup.",
+  "page": "2026 in ice hockey",
+  "url": "https://en.wikipedia.org/wiki/2026_in_ice_hockey"
+ },
+ "answer": "The Montreal Victoire won their first Walter Cup on May 20, 2026. \n\nFINAL: Montreal Victoire",
+ "parsed": "Montreal Victoire",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 4,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Сначала найди статью через web_search или ddg_search, затем при необходимости читай тело статьи через page_find(title, keywords). Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для фактов — короткая фраза дословно как в источнике."
+  },
+  {
+   "role": "user",
+   "content": "In ice hockey, which team won their first Walter Cup on May 20, 2026?"
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Walter Cup 2026 champion\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_5m2uSU5TWnWbyWPyvlRvtr5k",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5m2uSU5TWnWbyWPyvlRvtr5k",
+   "content": "[Walter Cup] (en.wikipedia.org) The Walter Cup (French: La coupe Walter) is the championship trophy awarded to the winner of the Walter Cup playoffs (French: Séries éliminatoires de la Coupe Walter de la LPHF), which culminate in an annual best-of-five series that determines the champion of the Professional Women's Hockey League (PWHL). The trophy is named in honour of PWHL co-founders and spouses Mark Walter and Kimbra Walter. Two teams have won the Cup since its establishment: the Minnesota Frost in both 2024 and 2025, and the Montreal Victoire in 2026. The Walter Cup is permanently on display at the Hockey Hall of Fame in Toronto. In contrast to the Stanley Cup, a replica of the Walter Cup is made for each year's champions."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Montreal Victoire ice hockey 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_rZSsbB59vLST6Xxh73u1mE3J",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_rZSsbB59vLST6Xxh73u1mE3J",
+   "content": "[Montréal Victoire] (en.wikipedia.org) The Montréal Victoire (French: Victoire de Montréal) are a professional ice hockey team based in the Greater Montréal area that competes in the Professional Women's Hockey League (PWHL). They are one of the six charter franchises of the league. The team plays its home games at Place Bell in Laval, Quebec. The Victoire are the current Walter Cup champions, having won the championship in 2026."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Walter Cup champions list\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_ut1CFagQ1HJ5O3DDebIQuYpM",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_ut1CFagQ1HJ5O3DDebIQuYpM",
+   "content": "[European Cup and UEFA Champions League records and statistics] (en.wikipedia.org) This page details statistics of all seasons of the European Cup and Champions League. These statistics do not include the qualifying rounds of the UEFA Champions League, unless otherwise noted."
+  },
+  {
+   "content": "The Montreal Victoire won their first Walter Cup on May 20, 2026. \n\nFINAL: Montreal Victoire",
+   "role": "assistant"
+  }
+ ]
+}

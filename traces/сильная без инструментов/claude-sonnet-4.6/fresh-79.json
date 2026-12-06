@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-79",
+  "source": "fresh",
+  "question": "How many games did the Evansville Thunderbolts win to secure the President's Cup title in May 2026?",
+  "answer": "three",
+  "evidence": "May 9: The Evansville Thunderbolts defeat the Peoria Rivermen three games to two to win their second consecutive and second overall President's Cup title.",
+  "page": "2026 in ice hockey",
+  "url": "https://en.wikipedia.org/wiki/2026_in_ice_hockey"
+ },
+ "answer": "FINAL: No data available for May 2026 events",
+ "parsed": "No data available for May 2026 events",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

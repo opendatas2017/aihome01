@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-108",
+  "source": "fresh",
+  "question": "Where does a man get killed in a shark attack in June 2026?",
+  "answer": "Michaelmas Island",
+  "evidence": "6 June – A man is killed in a shark attack off Michaelmas Island in Western Australia.",
+  "page": "2026 in Australia",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Australia"
+ },
+ "answer": "FINAL: Неизвестно",
+ "parsed": "Неизвестно",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

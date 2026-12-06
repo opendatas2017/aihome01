@@ -1,0 +1,180 @@
+{
+ "task": {
+  "id": "fresh-18",
+  "source": "fresh",
+  "question": "In Germany, what was the date when a Munich court imprisoned an Iraqi couple for enslaving and raping Yazidi girls?",
+  "answer": "13 July",
+  "evidence": "13 July – A Munich court imprisons an Iraqi couple who were members of Islamic State for enslaving and raping Yazidi girls.",
+  "page": "2026 in Germany",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Germany"
+ },
+ "answer": "мне не удалось найти конкретную дату, когда Мюнхенский суд приговорил иракскую пару к тюремному заключению за преступления против езидских девушек. Пожалуйста, проведите поиск в других источниках или новостях для получения этой информации. FINAL: <неизвестно>.",
+ "parsed": "<неизвестно>.",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 9,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Сначала найди статью через web_search или ddg_search, затем при необходимости читай тело статьи через page_find(title, keywords). Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для фактов — короткая фраза дословно как в источнике."
+  },
+  {
+   "role": "user",
+   "content": "In Germany, what was the date when a Munich court imprisoned an Iraqi couple for enslaving and raping Yazidi girls?"
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Munich court imprisoned Iraqi couple enslaving raping Yazidi girls date\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_66ssHmXhkN9umlCLRWGboPND",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_66ssHmXhkN9umlCLRWGboPND",
+   "content": "[Yazidi genocide] (en.wikipedia.org) The Yazidi genocide also known as the 74th firman by Yazidis, was perpetrated by the Islamic State in Iraq and Syria between 2014 and 2017. It was characterized by massacres, genocidal rape, and forced conversions to Islam. The Yazidis are a Kurdish-speaking group who are indigenous to Kurdistan and who practice Yazidism. Over a period of three years, Islamic State militants trafficked thousands of Yazidi women and girls and killed thousands of Yazidi men. The United Nations reported that the Islamic State killed about 5,000 Yazidis and trafficked about 10,800 Yazidi women and girls in a \"forced conversion campaign\" throughout Iraq. By 2015, upwards of 71% of the global Yazidi population had been displaced by the genocide, with most Yazidi refugees having fled to Iraq's Kurdistan Region and Syria's Rojava. The persecution of Yazidis, along with other religious minorities, took place after the Islamic State's Northern Iraq offensive of June 2014. Amid numerous atrocities committed by the Islamic State, the Yazidi genocide attracted international attention and prompted the United States to establish CJTF–OIR, a military coalition consisting of many Western countries and Turkey, Morocco, and Jordan. Additionally, the United States, the United Kingdom, and Australia made emergency airdrops to support Yazidi refugees who were trapped in the Sinjar Mountains due to the Islamic State's Northern Iraq offensive of August 2014. During the Sinjar massacre, in which the Islamic State killed and abducted thousands of trapped Yazidis, the United States and the United Kingdom began carrying out airstrikes on the advancing Islamic State militants, while the People's Defense Units and the Kurdistan Workers' Party jointly formed a humanitarian corridor to evacuate the rest of the Yazidi refugees from the Sinjar Mountains. The United Nations and several other organizations, including the Council of Europe and the European Union, have designated the anti-Yazidi campaign by the Islamic State as a genocide, as have the United States, Canada, Armenia, and Iraq."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Iraqi couple convicted Yazidi girls Munich court date\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_6MChgYYWpPE856a7luVtl9pC",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6MChgYYWpPE856a7luVtl9pC",
+   "content": "[Yazidi genocide] (en.wikipedia.org) The Yazidi genocide also known as the 74th firman by Yazidis, was perpetrated by the Islamic State in Iraq and Syria between 2014 and 2017. It was characterized by massacres, genocidal rape, and forced conversions to Islam. The Yazidis are a Kurdish-speaking group who are indigenous to Kurdistan and who practice Yazidism. Over a period of three years, Islamic State militants trafficked thousands of Yazidi women and girls and killed thousands of Yazidi men. The United Nations reported that the Islamic State killed about 5,000 Yazidis and trafficked about 10,800 Yazidi women and girls in a \"forced conversion campaign\" throughout Iraq. By 2015, upwards of 71% of the global Yazidi population had been displaced by the genocide, with most Yazidi refugees having fled to Iraq's Kurdistan Region and Syria's Rojava. The persecution of Yazidis, along with other religious minorities, took place after the Islamic State's Northern Iraq offensive of June 2014. Amid numerous atrocities committed by the Islamic State, the Yazidi genocide attracted international attention and prompted the United States to establish CJTF–OIR, a military coalition consisting of many Western countries and Turkey, Morocco, and Jordan. Additionally, the United States, the United Kingdom, and Australia made emergency airdrops to support Yazidi refugees who were trapped in the Sinjar Mountains due to the Islamic State's Northern Iraq offensive of August 2014. During the Sinjar massacre, in which the Islamic State killed and abducted thousands of trapped Yazidis, the United States and the United Kingdom began carrying out airstrikes on the advancing Islamic State militants, while the People's Defense Units and the Kurdistan Workers' Party jointly formed a humanitarian corridor to evacuate the rest of the Yazidi refugees from the Sinjar Mountains. The United Nations and several other organizations, including the Council of Europe and the European Union, have designated the anti-Yazidi campaign by the Islamic State as a genocide, as have the United States, Canada, Armenia, and Iraq."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\": \"Iraqi couple sentenced for enslaving Yazidi girls Munich court\", \"lang\": \"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_Gc8UPuUjUINWeTIMB6ij9V3C",
+     "type": "function"
+    },
+    {
+     "function": {
+      "arguments": "{\"query\": \"Munich court Iraqi couple Yazidi girls enslaving rape verdict date\", \"lang\": \"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_vSNg57xqbiKbz7OnJ7Vj4V2C",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_Gc8UPuUjUINWeTIMB6ij9V3C",
+   "content": "[Yazidi genocide] (en.wikipedia.org) The Yazidi genocide also known as the 74th firman by Yazidis, was perpetrated by the Islamic State in Iraq and Syria between 2014 and 2017. It was characterized by massacres, genocidal rape, and forced conversions to Islam. The Yazidis are a Kurdish-speaking group who are indigenous to Kurdistan and who practice Yazidism. Over a period of three years, Islamic State militants trafficked thousands of Yazidi women and girls and killed thousands of Yazidi men. The United Nations reported that the Islamic State killed about 5,000 Yazidis and trafficked about 10,800 Yazidi women and girls in a \"forced conversion campaign\" throughout Iraq. By 2015, upwards of 71% of the global Yazidi population had been displaced by the genocide, with most Yazidi refugees having fled to Iraq's Kurdistan Region and Syria's Rojava. The persecution of Yazidis, along with other religious minorities, took place after the Islamic State's Northern Iraq offensive of June 2014. Amid numerous atrocities committed by the Islamic State, the Yazidi genocide attracted international attention and prompted the United States to establish CJTF–OIR, a military coalition consisting of many Western countries and Turkey, Morocco, and Jordan. Additionally, the United States, the United Kingdom, and Australia made emergency airdrops to support Yazidi refugees who were trapped in the Sinjar Mountains due to the Islamic State's Northern Iraq offensive of August 2014. During the Sinjar massacre, in which the Islamic State killed and abducted thousands of trapped Yazidis, the United States and the United Kingdom began carrying out airstrikes on the advancing Islamic State militants, while the People's Defense Units and the Kurdistan Workers' Party jointly formed a humanitarian corridor to evacuate the rest of the Yazidi refugees from the Sinjar Mountains. The United Nations and several other organizations, including the Council of Europe and the European Union, have designated the anti-Yazidi campaign by the Islamic State as a genocide, as have the United States, Canada, Armenia, and Iraq."
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_vSNg57xqbiKbz7OnJ7Vj4V2C",
+   "content": "No data"
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Iraqi couple imprisoned for enslaving Yazidi girls date Germany\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_2Xv9Zx7Ov5EDrZ9akknQ8TqK",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2Xv9Zx7Ov5EDrZ9akknQ8TqK",
+   "content": "[Yazidi genocide] (en.wikipedia.org) The Yazidi genocide also known as the 74th firman by Yazidis, was perpetrated by the Islamic State in Iraq and Syria between 2014 and 2017. It was characterized by massacres, genocidal rape, and forced conversions to Islam. The Yazidis are a Kurdish-speaking group who are indigenous to Kurdistan and who practice Yazidism. Over a period of three years, Islamic State militants trafficked thousands of Yazidi women and girls and killed thousands of Yazidi men. The United Nations reported that the Islamic State killed about 5,000 Yazidis and trafficked about 10,800 Yazidi women and girls in a \"forced conversion campaign\" throughout Iraq. By 2015, upwards of 71% of the global Yazidi population had been displaced by the genocide, with most Yazidi refugees having fled to Iraq's Kurdistan Region and Syria's Rojava. The persecution of Yazidis, along with other religious minorities, took place after the Islamic State's Northern Iraq offensive of June 2014. Amid numerous atrocities committed by the Islamic State, the Yazidi genocide attracted international attention and prompted the United States to establish CJTF–OIR, a military coalition consisting of many Western countries and Turkey, Morocco, and Jordan. Additionally, the United States, the United Kingdom, and Australia made emergency airdrops to support Yazidi refugees who were trapped in the Sinjar Mountains due to the Islamic State's Northern Iraq offensive of August 2014. During the Sinjar massacre, in which the Islamic State killed and abducted thousands of trapped Yazidis, the United States and the United Kingdom began carrying out airstrikes on the advancing Islamic State militants, while the People's Defense Units and the Kurdistan Workers' Party jointly formed a humanitarian corridor to evacuate the rest of the Yazidi refugees from the Sinjar Mountains. The United Nations and several other organizations, including the Council of Europe and the European Union, have designated the anti-Yazidi campaign by the Islamic State as a genocide, as have the United States, Canada, Armenia, and Iraq."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"date Munich court Iraqi couple Yazidi girls sentenced\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_PqwwvrCKM88nqTdwXZ8WMeiM",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_PqwwvrCKM88nqTdwXZ8WMeiM",
+   "content": "[Yazidi genocide] (en.wikipedia.org) The Yazidi genocide also known as the 74th firman by Yazidis, was perpetrated by the Islamic State in Iraq and Syria between 2014 and 2017. It was characterized by massacres, genocidal rape, and forced conversions to Islam. The Yazidis are a Kurdish-speaking group who are indigenous to Kurdistan and who practice Yazidism. Over a period of three years, Islamic State militants trafficked thousands of Yazidi women and girls and killed thousands of Yazidi men. The United Nations reported that the Islamic State killed about 5,000 Yazidis and trafficked about 10,800 Yazidi women and girls in a \"forced conversion campaign\" throughout Iraq. By 2015, upwards of 71% of the global Yazidi population had been displaced by the genocide, with most Yazidi refugees having fled to Iraq's Kurdistan Region and Syria's Rojava. The persecution of Yazidis, along with other religious minorities, took place after the Islamic State's Northern Iraq offensive of June 2014. Amid numerous atrocities committed by the Islamic State, the Yazidi genocide attracted international attention and prompted the United States to establish CJTF–OIR, a military coalition consisting of many Western countries and Turkey, Morocco, and Jordan. Additionally, the United States, the United Kingdom, and Australia made emergency airdrops to support Yazidi refugees who were trapped in the Sinjar Mountains due to the Islamic State's Northern Iraq offensive of August 2014. During the Sinjar massacre, in which the Islamic State killed and abducted thousands of trapped Yazidis, the United States and the United Kingdom began carrying out airstrikes on the advancing Islamic State militants, while the People's Defense Units and the Kurdistan Workers' Party jointly formed a humanitarian corridor to evacuate the rest of the Yazidi refugees from the Sinjar Mountains. The United Nations and several other organizations, including the Council of Europe and the European Union, have designated the anti-Yazidi campaign by the Islamic State as a genocide, as have the United States, Canada, Armenia, and Iraq."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Iraqi couple sentenced for crimes against Yazidi girls Munich date\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_CNI45on4ZfnAzxuYbeyAl9sX",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_CNI45on4ZfnAzxuYbeyAl9sX",
+   "content": "[Yazidi genocide] (en.wikipedia.org) The Yazidi genocide also known as the 74th firman by Yazidis, was perpetrated by the Islamic State in Iraq and Syria between 2014 and 2017. It was characterized by massacres, genocidal rape, and forced conversions to Islam. The Yazidis are a Kurdish-speaking group who are indigenous to Kurdistan and who practice Yazidism. Over a period of three years, Islamic State militants trafficked thousands of Yazidi women and girls and killed thousands of Yazidi men. The United Nations reported that the Islamic State killed about 5,000 Yazidis and trafficked about 10,800 Yazidi women and girls in a \"forced conversion campaign\" throughout Iraq. By 2015, upwards of 71% of the global Yazidi population had been displaced by the genocide, with most Yazidi refugees having fled to Iraq's Kurdistan Region and Syria's Rojava. The persecution of Yazidis, along with other religious minorities, took place after the Islamic State's Northern Iraq offensive of June 2014. Amid numerous atrocities committed by the Islamic State, the Yazidi genocide attracted international attention and prompted the United States to establish CJTF–OIR, a military coalition consisting of many Western countries and Turkey, Morocco, and Jordan. Additionally, the United States, the United Kingdom, and Australia made emergency airdrops to support Yazidi refugees who were trapped in the Sinjar Mountains due to the Islamic State's Northern Iraq offensive of August 2014. During the Sinjar massacre, in which the Islamic State killed and abducted thousands of trapped Yazidis, the United States and the United Kingdom began carrying out airstrikes on the advancing Islamic State militants, while the People's Defense Units and the Kurdistan Workers' Party jointly formed a humanitarian corridor to evacuate the rest of the Yazidi refugees from the Sinjar Mountains. The United Nations and several other organizations, including the Council of Europe and the European Union, have designated the anti-Yazidi campaign by the Islamic State as a genocide, as have the United States, Canada, Armenia, and Iraq."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Munich court Iraqi couple Yazidi girls enslaving verdict news\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_zPHf7mvkjkT1bCg7hvOu9cRG",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_zPHf7mvkjkT1bCg7hvOu9cRG",
+   "content": "[Völkerstrafgesetzbuch] (en.wikipedia.org) The Völkerstrafgesetzbuch (German: [ˈfœlkɐˌʃtʁaːfɡəˌzɛtsbuːx], \"Code of Crimes against International Law\"), abbreviated VStGB, is a German law that regulates crimes against (public) international law. It allows cases to be brought against suspects under international criminal law provisions, meaning that suspects can be prosecuted even though both they and their victims are foreigners and the crime itself took place abroad. The VStGB was created to bring the German criminal law in accordance with the Rome Statute of the International Criminal Court. It was announced on 26 June 2002 and became law 30 June 2002."
+  },
+  {
+   "role": "user",
+   "content": "Инструменты больше недоступны. Ответь по тому, что уже известно, последней строкой FINAL: <ответ>."
+  },
+  {
+   "content": "мне не удалось найти конкретную дату, когда Мюнхенский суд приговорил иракскую пару к тюремному заключению за преступления против езидских девушек. Пожалуйста, проведите поиск в других источниках или новостях для получения этой информации. FINAL: <неизвестно>.",
+   "role": "assistant"
+  }
+ ]
+}

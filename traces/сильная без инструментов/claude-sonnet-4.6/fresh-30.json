@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-30",
+  "source": "fresh",
+  "question": "In which city was journalist Alican Uludag arrested in Turkey in February 2026?",
+  "answer": "Ankara",
+  "evidence": "19 February – Journalist Alican Uludag is arrested in Ankara on charges of insulting president Erdoğan on social media.",
+  "page": "2026 in Turkey",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Turkey"
+ },
+ "answer": "FINAL: Ankara",
+ "parsed": "Ankara",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

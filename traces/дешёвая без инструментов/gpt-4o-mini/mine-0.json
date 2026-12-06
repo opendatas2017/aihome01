@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-0",
+  "source": "fresh",
+  "question": "Какую рекордную скорость ветра зафиксировали в Ирландии во время шторма Éowyn 24 января 2025 года?",
+  "answer": "183 km/h",
+  "evidence": "January 24 – Storm Éowyn hits Ireland and the United Kingdom. Record high wind speeds of 183 km/h (114 mph) are recorded in Ireland, while over a million homes are left without power.",
+  "page": "2025",
+  "url": "https://en.wikipedia.org/wiki/2025"
+ },
+ "answer": "FINAL: Данные отсутствуют",
+ "parsed": "Данные отсутствуют",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

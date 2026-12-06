@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-103",
+  "source": "fresh",
+  "question": "Who replaced José Jerí as president of Peru in February 2026?",
+  "answer": "José María Balcázar",
+  "evidence": "February 17 – Peruvian president José Jerí was censured by Congress and replaced by José María Balcázar.",
+  "page": "2026 in politics",
+  "url": "https://en.wikipedia.org/wiki/2026_in_politics"
+ },
+ "answer": "FINAL: José María Balcázar",
+ "parsed": "José María Balcázar",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-32",
+  "source": "fresh",
+  "question": "Who won the Archibald Prize on May 8, 2026?",
+  "answer": "Richard Lewer",
+  "evidence": "May 8 – Richard Lewer wins the Archibald Prize for his portrait of the Pitjantjatjara elder and artist Iluwanti Ken.",
+  "page": "2026 in art",
+  "url": "https://en.wikipedia.org/wiki/2026_in_art"
+ },
+ "answer": "FINAL: Unknown — this date is beyond my knowledge cutoff",
+ "parsed": "Unknown — this date is beyond my knowledge cutoff",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

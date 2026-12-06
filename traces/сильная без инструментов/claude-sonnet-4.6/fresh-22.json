@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-22",
+  "source": "fresh",
+  "question": "In animation, what is the name of the indie animated series created by Matt Braly that was fully funded on March 17, 2026?",
+  "answer": "Clara and the Below",
+  "evidence": "March 17: The Kickstarter campaign for Amphibia creator Matt Braly's indie animated series Clara and the Below was fully funded within 15 minutes of launching.",
+  "page": "2026 in animation",
+  "url": "https://en.wikipedia.org/wiki/2026_in_animation"
+ },
+ "answer": "FINAL: I don't have information about that specific funding event from March 17, 2026, as it falls outside my knowledge.",
+ "parsed": "I don't have information about that specific funding event from March 17, 2026, as it falls outside my knowledge.",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

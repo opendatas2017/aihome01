@@ -1,0 +1,125 @@
+{
+ "task": {
+  "id": "fresh-1",
+  "source": "fresh",
+  "question": "What date was Progress MS-33 launched to the ISS?",
+  "answer": "22 March",
+  "evidence": "On 22 March, Roscosmos launched Progress MS-33 to ISS, the first space station uncrewed cargo flight of the year and the first launch from the Baikonur Cosmodrome Site 31 after substantial repairs necessitated by the damage caused by the November 2025 launch of Soyuz MS-28. Further resupply missions to ISS were: Cygnus NG-24 on 11 April, Progress MS-34 on 25 April, and SpaceX CRS-34 on 15 May.",
+  "page": "2026 in spaceflight",
+  "url": "https://en.wikipedia.org/wiki/2026_in_spaceflight"
+ },
+ "answer": "Progress MS-33 was launched on March 22, 2026. \n\nFINAL: March 22, 2026",
+ "parsed": "March 22, 2026",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 6,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Сначала найди статью через web_search или ddg_search, затем при необходимости читай тело статьи через page_find(title, keywords). Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для фактов — короткая фраза дословно как в источнике."
+  },
+  {
+   "role": "user",
+   "content": "What date was Progress MS-33 launched to the ISS?"
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Progress MS-33 launch date\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_44Q6lsOADh2PLyEvjnoKyFWW",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_44Q6lsOADh2PLyEvjnoKyFWW",
+   "content": "[Progress MS-33] (en.wikipedia.org) Progress MS-33 (Russian: Прогресс МC-33), Russian production No. 463, identified by NASA as Progress 94, was a Progress cargo spacecraft mission by Roscosmos to resupply the International Space Station (ISS). It is the 186th flight of a Progress spacecraft and was originally scheduled to launch in late 2025, but was delayed to 22 March 2026 due to damage at Baikonur Cosmodrome Site 31 following the launch of Soyuz MS-28."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Progress MS-33 launch\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_QEQ0v5N07OCMMkS0ZRynECxk",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_QEQ0v5N07OCMMkS0ZRynECxk",
+   "content": "[Progress MS-33] (en.wikipedia.org) Progress MS-33 (Russian: Прогресс МC-33), Russian production No. 463, identified by NASA as Progress 94, was a Progress cargo spacecraft mission by Roscosmos to resupply the International Space Station (ISS). It is the 186th flight of a Progress spacecraft and was originally scheduled to launch in late 2025, but was delayed to 22 March 2026 due to damage at Baikonur Cosmodrome Site 31 following the launch of Soyuz MS-28."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Progress MS-33\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_fYERQBtATLjuGxVIQq1YyPu0",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_fYERQBtATLjuGxVIQq1YyPu0",
+   "content": "[Progress MS-33] (en.wikipedia.org) Progress MS-33 (Russian: Прогресс МC-33), Russian production No. 463, identified by NASA as Progress 94, was a Progress cargo spacecraft mission by Roscosmos to resupply the International Space Station (ISS). It is the 186th flight of a Progress spacecraft and was originally scheduled to launch in late 2025, but was delayed to 22 March 2026 due to damage at Baikonur Cosmodrome Site 31 following the launch of Soyuz MS-28."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Progress MS-33\",\"lang\":\"ru\"}",
+      "name": "web_search"
+     },
+     "id": "call_3OE7K0Ble1rthpMMxAVIcFVo",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3OE7K0Ble1rthpMMxAVIcFVo",
+   "content": "[Криштиану Роналду] (ru.wikipedia.org) Криштиа́ну Рона́лду душ Са́нтуш Аве́йру (порт. Cristiano Ronaldo dos Santos Aveiro; европейский португальский: [kɾiʃˈtjɐnu ʁoˈnaɫdu] ; род. 5 февраля 1985, Фуншал) — португальский футболист, нападающий и капитан саудовского клуба «Ан-Наср». Выступал за сборную Португалии, в составе которой провёл рекордные 234 матча и забил 146 голов. Является лучшим бомбардиром в истории национальных сборных. Чемпион Европы (2016), двукратный победитель Лиги наций УЕФА (2019, 2025), пятикратный победитель Лиги чемпионов УЕФА. Обладатель «Золотого мяча» France Football (2008, 2016, 2017) и «Золотого мяча» ФИФА (2013, 2014). Считается одним из лучших футболистов всех времён. Рекордсмен по количеству матчей за национальную сборную, лучший бомбардир в истории футбола по данным МФФИИС и RSSSF, самый результативный футболист на уровне сборных. Признан Португальской футбольной федерацией лучшим игроком в истории португальского футбола. Первый футболист в истории, которому удалось выиграть английскую Премьер-лигу, испанскую Примеру и итальянскую Серию A. Признавался лучшим игроком и бомбардиром сезона в каждом из этих турниров. Начал профессиональную карьеру в португальском клубе «Спортинг», в 2003 году перешёл в английский «Манчестер Юнайтед», в 2009 году — в испанский «Реал Мадрид» (сумма этого трансфера до 2013 года была рекордной за всю историю футбола), в 2018 году — в итальянский «Ювентус». Неоднократно становился обладателем «Золотой бутсы» (2008, 2011, 2014, 2015), награды «Игрока года ФИФА» (2008), The Best FIFA Football Awards (2016, 2017) и «Игрока года УЕФА» (2014, 2016, 2017). Является рекордсменом по количеству проведённых матчей в еврокубках, лучшим бомбардиром европейских турниров за всё время, лучшим ассистентом в истории Лиги чемпионов УЕФА и рекордные семь раз становился лучшим бомбардиром сезона в Лиге чемпионов УЕФА, шесть из которых — подряд: в 2008, а также в 2013, 2014, 2015, 2016, 2017 и 2018 годах. После третьей подряд победы в Лиге чемпионов в составе «Реал Мадрида» стал первым игроком, выигравшим этот трофей пять раз. За национальную сборную Португалии провёл более 230 матчей, сыграл на 16 турнирах и отличился на 15 из них. С 2008 года является капитаном сборной, в 2014 году стал её лучшим бомбардиром, а в 2016 году установил рекорд по количеству матчей. В составе сборной стал чемпионом Европы 2016, а также победителем Лиги наций УЕФА 2019 и 2025. Первый европеец, который смог забить 100 или больше мячей в составе сборной. Один из самых узнаваемых спортсменов в мире, признан самым высокооплачиваемым спортсменом мира по версии журнала Forbes в 2016, 2017 и 2023—2026 годах, а также самым известным спортсменом мира по версии ESPN в 2016, 2017, 2018 и 2019 годах. Time включил Роналду в список ста самых влиятельных людей в мире в 2014 году. C 2010 по 2019, заработав, по оценкам журнала Forbes, 800 млн долларов, занял второе место в списке самых высокооплачиваемых спортсменов десятилетия, уступив лишь Флойду Мейвезеру. В ноябре 2022 года стал первым в истории человеком, набравшим 500 миллионов подписчиков в Instagram."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Прогресс МС-33\",\"lang\":\"ru\"}",
+      "name": "web_search"
+     },
+     "id": "call_T2K25zbWI3a0yFwxIZb2Fzf5",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_T2K25zbWI3a0yFwxIZb2Fzf5",
+   "content": "[Прогресс МС-33] (ru.wikipedia.org) «Прогресс МС-33» (№ 463) — космический транспортный грузовой корабль серии «Прогресс», запуск которого состоялся 22 марта 2026 года в 14:59 к МСК с помощью ракеты-носителя «Союз-2.1а» со стартового комплекса «Восток» (Площадка 31) космодрома Байконур по программе 94-й миссии снабжения Международной космической станции. Это 186-й полёт космического корабля серии «Прогресс» (из них 97 — к МКС)."
+  },
+  {
+   "content": "Progress MS-33 was launched on March 22, 2026. \n\nFINAL: March 22, 2026",
+   "role": "assistant"
+  }
+ ]
+}

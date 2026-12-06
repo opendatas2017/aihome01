@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-29",
+  "source": "fresh",
+  "question": "Who resigned as President of Romania on February 12, 2025?",
+  "answer": "Klaus Iohannis",
+  "evidence": "February 12 – Klaus Iohannis resigns as President of Romania, making him the first Romanian president to do so post-revolution.",
+  "page": "2025",
+  "url": "https://en.wikipedia.org/wiki/2025"
+ },
+ "answer": "FINAL: Klaus Iohannis",
+ "parsed": "Klaus Iohannis",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-23",
+  "source": "fresh",
+  "question": "In Ukraine, who was arrested on February 15, 2026, while attempting to flee the country?",
+  "answer": "German Galushchenko",
+  "evidence": "15 February – Former energy minister German Galushchenko is arrested while attempting to flee Ukraine aboard a train amid corruption charges against him.",
+  "page": "2026 in Ukraine",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Ukraine"
+ },
+ "answer": "FINAL: Нет данных — эта дата выходит за пределы моих знаний",
+ "parsed": "Нет данных — эта дата выходит за пределы моих знаний",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

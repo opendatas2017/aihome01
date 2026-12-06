@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-120",
+  "source": "fresh",
+  "question": "What operation was involved in the United States seizing tankers in January 2026?",
+  "answer": "Operation Southern Spear",
+  "evidence": "January 7 – The United States seizes two shadow fleet tankers, including one under a Russian flag, in the United States oil blockade during Operation Southern Spear.",
+  "page": "2026",
+  "url": "https://en.wikipedia.org/wiki/2026"
+ },
+ "answer": "FINAL: Seizure of tankers due to sanctions violations",
+ "parsed": "Seizure of tankers due to sanctions violations",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

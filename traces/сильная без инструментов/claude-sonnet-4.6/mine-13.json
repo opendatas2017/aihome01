@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-13",
+  "source": "fresh",
+  "question": "Who was elected as the 10th President of the International Olympic Committee on March 20, 2025?",
+  "answer": "Kirsty Coventry",
+  "evidence": "March 20 – Kirsty Coventry is elected as the 10th, first female and first African President of the International Olympic Committee in the first round of voting in the 144th IOC Session.",
+  "page": "2025",
+  "url": "https://en.wikipedia.org/wiki/2025"
+ },
+ "answer": "FINAL: Kirsty Coventry",
+ "parsed": "Kirsty Coventry",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

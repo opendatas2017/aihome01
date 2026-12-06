@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-7",
+  "source": "fresh",
+  "question": "Which Super Bowl was won by the Philadelphia Eagles on February 9, 2025?",
+  "answer": "Super Bowl LIX",
+  "evidence": "9 | American football | Super Bowl LIX | Domestic | Philadelphia Eagles",
+  "page": "2025 in sports",
+  "url": "https://en.wikipedia.org/wiki/2025_in_sports"
+ },
+ "answer": "FINAL: Super Bowl LIX",
+ "parsed": "Super Bowl LIX",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

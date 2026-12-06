@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-82",
+  "source": "fresh",
+  "question": "What was the death toll from the fire at a shoe factory in China in July 2026?",
+  "answer": "28 people",
+  "evidence": "9 July — A fire at a shoe factory in Jinjiang, Quanzhou kills 28 people.",
+  "page": "2026 in China",
+  "url": "https://en.wikipedia.org/wiki/2026_in_China"
+ },
+ "answer": "FINAL: N/A",
+ "parsed": "N/A",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

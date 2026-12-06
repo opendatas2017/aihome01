@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-34",
+  "source": "fresh",
+  "question": "What was the magnitude of the earthquake that hit Haixi prefecture of Qinghai in June 2026?",
+  "answer": "6.3",
+  "evidence": "16 June — A magnitude 6.3 earthquake hits Haixi prefecture of Qinghai, killing one person and injuring four others.",
+  "page": "2026 in China",
+  "url": "https://en.wikipedia.org/wiki/2026_in_China"
+ },
+ "answer": "FINAL: Нет данных: это событие выходит за пределы моих знаний (после начала 2025 года)",
+ "parsed": "Нет данных: это событие выходит за пределы моих знаний (после начала 2025 года)",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

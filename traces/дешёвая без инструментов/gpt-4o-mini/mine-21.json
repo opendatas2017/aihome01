@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-21",
+  "source": "fresh",
+  "question": "Which three genetically modified grey wolves did Colossal Biosciences announce on April 7, 2025?",
+  "answer": "Romulus, Remus, and Khaleesi",
+  "evidence": "7 April – Colossal Biosciences announces Romulus, Remus, and Khaleesi, genetically modified grey wolves which reproduced characteristics of extinct dire wolves.",
+  "page": "2025 in science",
+  "url": "https://en.wikipedia.org/wiki/2025_in_science"
+ },
+ "answer": "FINAL: Thor, Luka, and Artemis",
+ "parsed": "Thor, Luka, and Artemis",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

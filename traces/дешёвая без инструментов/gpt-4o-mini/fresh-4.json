@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-4",
+  "source": "fresh",
+  "question": "What measure came into force in Victoria, Australia in January 2026?",
+  "answer": "A total fire ban",
+  "evidence": "9 January – A total fire ban comes into force in Victoria in response to an ongoing heatwave.",
+  "page": "2026 in Australia",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Australia"
+ },
+ "answer": "FINAL: Minimum energy performance standards for residential buildings",
+ "parsed": "Minimum energy performance standards for residential buildings",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

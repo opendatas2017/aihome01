@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-23",
+  "source": "fresh",
+  "question": "What redshift of galaxy MoM-z14 was reported on May 16, 2025?",
+  "answer": "14.44",
+  "evidence": "16 May – MoM-z14, discovered using the James Webb Space Telescope, is confirmed as the most distant galaxy ever detected, with a redshift of 14.44 placing its formation within 280 million years of the Big Bang.",
+  "page": "2025 in science",
+  "url": "https://en.wikipedia.org/wiki/2025_in_science"
+ },
+ "answer": "FINAL: Неизвестно",
+ "parsed": "Неизвестно",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

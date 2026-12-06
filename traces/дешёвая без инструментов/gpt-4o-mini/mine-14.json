@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-14",
+  "source": "fresh",
+  "question": "What magnitude was the Myanmar earthquake of March 28, 2025?",
+  "answer": "7.7",
+  "evidence": "March 28 – A 7.7-magnitude earthquake occurs in Myanmar, resulting in 5,413 killed and 11,402 injured.",
+  "page": "2025",
+  "url": "https://en.wikipedia.org/wiki/2025"
+ },
+ "answer": "FINAL: Неизвестно",
+ "parsed": "Неизвестно",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-99",
+  "source": "fresh",
+  "question": "Who became the first US dollar trillionaire in June 2026?",
+  "answer": "Elon Musk",
+  "evidence": "June 12 – Elon Musk becomes the first US dollar trillionaire with the initial public offering of SpaceX.",
+  "page": "2026",
+  "url": "https://en.wikipedia.org/wiki/2026"
+ },
+ "answer": "FINAL: Неизвестно",
+ "parsed": "Неизвестно",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

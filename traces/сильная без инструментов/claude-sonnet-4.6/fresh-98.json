@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-98",
+  "source": "fresh",
+  "question": "What document was signed by US president Donald Trump and Iranian president Masoud Pezeshkian in June 2026?",
+  "answer": "Islamabad Memorandum",
+  "evidence": "17 June – US president Donald Trump and Iranian president Masoud Pezeshkian sign the Islamabad Memorandum to end the 2026 Iran war, with Trump signing the document during dinner with President Macron at the Palace of Versailles.",
+  "page": "2026 in France",
+  "url": "https://en.wikipedia.org/wiki/2026_in_France"
+ },
+ "answer": "FINAL: Нет данных — это событие выходит за пределы моих знаний (после начала 2025 года).",
+ "parsed": "Нет данных — это событие выходит за пределы моих знаний (после начала 2025 года).",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

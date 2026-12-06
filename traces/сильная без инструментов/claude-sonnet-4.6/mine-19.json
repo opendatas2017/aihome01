@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-19",
+  "source": "fresh",
+  "question": "Which former Philippine president was arrested on March 11, 2025 after an ICC warrant?",
+  "answer": "Rodrigo Duterte",
+  "evidence": "March 11 – The former President of the Philippines, Rodrigo Duterte, is arrested in the Philippines after being served an arrest warrant from the International Criminal Court for crimes against humanity.",
+  "page": "2025",
+  "url": "https://en.wikipedia.org/wiki/2025"
+ },
+ "answer": "FINAL: Rodrigo Duterte",
+ "parsed": "Rodrigo Duterte",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

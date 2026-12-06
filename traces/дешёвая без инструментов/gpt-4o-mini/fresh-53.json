@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-53",
+  "source": "fresh",
+  "question": "Who was appointed as the president and chief executive officer of the Rochester Philharmonic Orchestra effective August 17, 2026?",
+  "answer": "Tonya McBride Robles",
+  "evidence": "The Rochester Philharmonic Orchestra announces the appointment of Tonya McBride Robles as its next president and chief executive officer, effective 17 August 2026.",
+  "page": "2026 in classical music",
+  "url": "https://en.wikipedia.org/wiki/2026_in_classical_music"
+ },
+ "answer": "FINAL: No information available",
+ "parsed": "No information available",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

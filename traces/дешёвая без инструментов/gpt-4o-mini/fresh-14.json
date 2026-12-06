@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-14",
+  "source": "fresh",
+  "question": "What city in Spain experienced a fatal incident during the 2026 FIFA World Cup final celebrations?",
+  "answer": "Ciudad Rodrigo",
+  "evidence": "20 July – One person is killed by a collapsed fountain in Ciudad Rodrigo during celebrations over the 2026 FIFA World Cup final.",
+  "page": "2026 in Spain",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Spain"
+ },
+ "answer": "FINAL: Madrid",
+ "parsed": "Madrid",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

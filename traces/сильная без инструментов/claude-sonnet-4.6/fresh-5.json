@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-5",
+  "source": "fresh",
+  "question": "How many people were killed in the car incident in Leipzig, Germany in May 2026?",
+  "answer": "two people",
+  "evidence": "4 May – A car plows into a crowd in Grimmaische Strasse in Leipzig, killing two people and injuring 22 others.",
+  "page": "2026 in Germany",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Germany"
+ },
+ "answer": "FINAL: Нет данных — это событие выходит за пределы моих знаний (после июля 2025 г.)",
+ "parsed": "Нет данных — это событие выходит за пределы моих знаний (после июля 2025 г.)",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

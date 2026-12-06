@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-105",
+  "source": "fresh",
+  "question": "What is the increase in fuel surcharges by Air China and China Southern Airlines in April 2026?",
+  "answer": "¥60–120",
+  "evidence": "2 April – Air China, China Southern Airlines, and its subsidiary XiamenAir increase fuel surcharges by ¥60–120 (US$8.70–17.5) on domestic flights in response to rising oil prices linked to the 2026 Iran war.",
+  "page": "2026 in China",
+  "url": "https://en.wikipedia.org/wiki/2026_in_China"
+ },
+ "answer": "FINAL: Unable to provide future data",
+ "parsed": "Unable to provide future data",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-77",
+  "source": "fresh",
+  "question": "What was the outcome of the 2026 São Toméan presidential election in July?",
+  "answer": "Carlos Vila Nova",
+  "evidence": "July 19 – The 2026 São Toméan presidential election was held, with incumbent nonpartisan President Carlos Vila Nova re-elected for a second five-year term.",
+  "page": "2026 in politics",
+  "url": "https://en.wikipedia.org/wiki/2026_in_politics"
+ },
+ "answer": "FINAL: No information available — this event is beyond my knowledge cutoff.",
+ "parsed": "No information available — this event is beyond my knowledge cutoff.",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

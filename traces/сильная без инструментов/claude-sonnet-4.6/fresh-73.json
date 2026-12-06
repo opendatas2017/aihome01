@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-73",
+  "source": "fresh",
+  "question": "Who was sentenced to two years' imprisonment for bribery in South Korea on August 31, 2026?",
+  "answer": "Han Hak-ja",
+  "evidence": "31 August – A court in Seoul sentences Unification Church leader Han Hak-ja to two years' imprisonment for bribery involving former first lady Kim Keon Hee.",
+  "page": "2026 in South Korea",
+  "url": "https://en.wikipedia.org/wiki/2026_in_South_Korea"
+ },
+ "answer": "FINAL: Нет данных: это событие выходит за пределы моих знаний.",
+ "parsed": "Нет данных: это событие выходит за пределы моих знаний.",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

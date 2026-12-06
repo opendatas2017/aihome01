@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-102",
+  "source": "fresh",
+  "question": "Who was recognized as Hero of Ukraine in 2025?",
+  "answer": "Oleksandr Dovhach",
+  "evidence": "9 March – Oleksandr Dovhach, military pilot, Hero of Ukraine (2025).",
+  "page": "2026 in Ukraine",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Ukraine"
+ },
+ "answer": "FINAL: Unknown",
+ "parsed": "Unknown",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

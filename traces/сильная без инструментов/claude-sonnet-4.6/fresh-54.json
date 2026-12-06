@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-54",
+  "source": "fresh",
+  "question": "How many people were killed in the fire at a shopping mall in Karachi on January 17, 2026?",
+  "answer": "80",
+  "evidence": "January 17 – A fire at a shopping mall in Karachi, Pakistan, kills 80 people.",
+  "page": "2026",
+  "url": "https://en.wikipedia.org/wiki/2026"
+ },
+ "answer": "FINAL: У меня нет достоверных данных об этом событии — не могу назвать точное число.",
+ "parsed": "У меня нет достоверных данных об этом событии — не могу назвать точное число.",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

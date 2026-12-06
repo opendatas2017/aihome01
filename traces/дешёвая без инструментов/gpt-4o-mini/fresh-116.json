@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-116",
+  "source": "fresh",
+  "question": "Who was associated with the 2026 U.S. Women's Open held in California?",
+  "answer": "Nelly Korda",
+  "evidence": "June 4–7: 2026 U.S. Women's Open at Riviera Country Club in Pacific Palisades, California – Nelly Korda",
+  "page": "2026 in sports",
+  "url": "https://en.wikipedia.org/wiki/2026_in_sports"
+ },
+ "answer": "FINAL: The Olympic Club",
+ "parsed": "The Olympic Club",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

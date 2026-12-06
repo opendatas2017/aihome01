@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-114",
+  "source": "fresh",
+  "question": "What type of facility opened in St. John's, Newfoundland and Labrador on January 12, 2026?",
+  "answer": "Urgent Care Centre",
+  "evidence": "January 12 – A new Urgent Care Centre opens in St. John's, Newfoundland and Labrador.",
+  "page": "2026 in Canada",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Canada"
+ },
+ "answer": "FINAL: I don't have information about this specific event.",
+ "parsed": "I don't have information about this specific event.",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

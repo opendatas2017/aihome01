@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-93",
+  "source": "fresh",
+  "question": "Which country wins the 2026 FIFA World Cup on July 19, 2026?",
+  "answer": "Spain",
+  "evidence": "19 July – Spain wins the 2026 FIFA World Cup after defeating Argentina 1–0 at the final.",
+  "page": "2026 in Spain",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Spain"
+ },
+ "answer": "FINAL: Unknown — the 2026 FIFA World Cup has not yet taken place.",
+ "parsed": "Unknown — the 2026 FIFA World Cup has not yet taken place.",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

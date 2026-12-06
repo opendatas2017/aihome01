@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-104",
+  "source": "fresh",
+  "question": "How many people were killed in the bus accident in Udhampur, Jammu and Kashmir?",
+  "answer": "21",
+  "evidence": "20 April – A bus falls into a gorge in Udhampur, Jammu and Kashmir, killing 21 people and injuring 45 others.",
+  "page": "2026 in India",
+  "url": "https://en.wikipedia.org/wiki/2026_in_India"
+ },
+ "answer": "FINAL: 9",
+ "parsed": "9",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

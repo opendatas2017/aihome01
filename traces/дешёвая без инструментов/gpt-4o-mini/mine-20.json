@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-20",
+  "source": "fresh",
+  "question": "What SpaceX crewed mission launched on April 1, 2025 as the first to enter a polar retrograde orbit?",
+  "answer": "Fram2",
+  "evidence": "1 April – Fram2 launches aboard a SpaceX Falcon 9 rocket, becoming the first crewed spaceflight to enter a polar retrograde orbit, i.e., to fly over Earth's poles.",
+  "page": "2025 in science",
+  "url": "https://en.wikipedia.org/wiki/2025_in_science"
+ },
+ "answer": "FINAL: Crew-12",
+ "parsed": "Crew-12",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

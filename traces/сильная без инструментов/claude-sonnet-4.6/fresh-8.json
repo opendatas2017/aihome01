@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-8",
+  "source": "fresh",
+  "question": "Who was charged by the FSB in Russia on 29 July 2026?",
+  "answer": "Pavel Durov",
+  "evidence": "29 July – The FSB charges Telegram founder Pavel Durov of assisting Ukraine's \"terrorism\".",
+  "page": "2026 in Russia",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Russia"
+ },
+ "answer": "FINAL: I don't have information about events on 29 July 2026, as that date is beyond my knowledge cutoff.",
+ "parsed": "I don't have information about events on 29 July 2026, as that date is beyond my knowledge cutoff.",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

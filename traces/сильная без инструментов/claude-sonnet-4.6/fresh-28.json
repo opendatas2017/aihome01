@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-28",
+  "source": "fresh",
+  "question": "What was the number of people killed in the mass shooting at Tumbler Ridge Secondary School in British Columbia, Canada, in February 2026?",
+  "answer": "nine",
+  "evidence": "February 10 – At least nine people, including the perpetrator, are killed, and 27 are injured in a mass shooting at Tumbler Ridge Secondary School and at a residence in Tumbler Ridge, British Columbia, Canada.",
+  "page": "2026",
+  "url": "https://en.wikipedia.org/wiki/2026"
+ },
+ "answer": "FINAL: No such event found in my knowledge base",
+ "parsed": "No such event found in my knowledge base",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

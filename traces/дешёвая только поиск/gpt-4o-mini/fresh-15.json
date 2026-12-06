@@ -1,0 +1,87 @@
+{
+ "task": {
+  "id": "fresh-15",
+  "source": "fresh",
+  "question": "Who was dismissed as Commander-in-Chief of the Armed Forces of Ukraine on 21 July 2026?",
+  "answer": "Oleksandr Syrskyi",
+  "evidence": "21 July – President Zelenskyy dismisses Oleksandr Syrskyi as Commander-in-Chief of the Armed Forces of Ukraine, replacing him with Mykhailo Drapatyi amidst protests demanding Syrskyi’s removal.",
+  "page": "2026 in Ukraine",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Ukraine"
+ },
+ "answer": "On 21 July 2026, Oleksandr Syrskyi was dismissed as Commander-in-Chief of the Armed Forces of Ukraine. \n\nFINAL: Oleksandr Syrskyi",
+ "parsed": "Oleksandr Syrskyi",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 4,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Сначала найди статью через web_search или ddg_search, затем при необходимости читай тело статьи через page_find(title, keywords). Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для фактов — короткая фраза дословно как в источнике."
+  },
+  {
+   "role": "user",
+   "content": "Who was dismissed as Commander-in-Chief of the Armed Forces of Ukraine on 21 July 2026?"
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Commander-in-Chief of the Armed Forces of Ukraine dismissed July 21 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_3qWQALlz4iUObEswtfPnYY41",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3qWQALlz4iUObEswtfPnYY41",
+   "content": "[Armed Forces of Ukraine] (en.wikipedia.org) The Armed Forces of Ukraine (AFU; Ukrainian: Збройні сили України, romanised: Zbroini syly Ukrainy, pronounced [ˈzbrɔjn⁽ʲ⁾i ˈsɪlɪ ʊkrɐˈjinɪ]) are the military forces of Ukraine. They consist of the three branches: the Ground Forces, the Air Force and the Navy, and a number of separately organized forces and specialized support commands: the Air Assault Forces, the Marine Corps, the Special Operations Forces, the Unmanned Systems Forces, the Territorial Defence Forces, the Medical Forces, Support Forces, Logistics Forces and the Communications and Cybersecurity Troops. Ukraine's navy includes its own Naval Aviation, and the National Guard serves as a paramilitary reserve component of the Armed Forces. With a total strength of 4.9 million, the AFU is the fifth largest armed force in the world. Military units of other countries have participated regularly in multinational military exercises in Ukraine, with many of these exercises being held under the NATO cooperation programme Partnership for Peace. Due to the ongoing Russo-Ukrainian war, the Ukrainian Armed Forces has been described as \"the most battle-hardened in Europe\". According to the IISS, the AFU had the world's eighth largest defence budget in 2025. It operates one of the largest and most diverse drone fleets in the world. Its Soviet era military equipment is currently being replaced with NATO standard military equipment."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"July 21 2026 Ukraine military news\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_beklm1q1MDrisYsM2DXcSS7g",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_beklm1q1MDrisYsM2DXcSS7g",
+   "content": "[2026 Ukrainian counteroffensives] (en.wikipedia.org) In February 2026, Ukraine launched a local counteroffensive on the southern front of the Russo-Ukrainian war with the goal of expelling Russian forces from the Dnipropetrovsk Oblast. The offensive later extended into Donetsk Oblast and aimed to disrupt Russia’s 2026 spring-summer offensive. The offensive marked the first time since the 2024 Kursk offensive that Ukrainian forces made a monthly net gain of territory over Russia and the largest Ukrainian offensive inside the country since the 2023 counteroffensive. Later that same year, Ukraine also launched Operation Vivaldi, in reference to Antonio Vivaldi's notable work The Four Seasons, in the northern part of Donetsk Oblast, near the city of Lyman. This was followed by Operation Bear Trap in the north-east in November; and Operation Whale, taking place in the south-east, made public in December."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"dismissal Commander-in-Chief Ukraine July 21 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_b1HfpqG95M0ko0eWG6YoGk1C",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_b1HfpqG95M0ko0eWG6YoGk1C",
+   "content": "[Protests against the dismissal of Mykhailo Fedorov] (en.wikipedia.org) Protests against the dismissal of Mykhailo Fedorov, sometimes called the pro-Fedorov protests, began on 15 July 2026 after Mykhailo Fedorov, the Minister of Defence of Ukraine, was dismissed from his position by Ukrainian President Volodymyr Zelenskyy, leading to widespread protests by Ukrainian citizens throughout the country. The dismissal was officially part of a wider cabinet reshuffle being conducted by Zelenskyy for the new Koretskyi Government, but as was widely reported, including by Fedorov and Zelenskyy, infighting between Fedorov and others in political and military leadership played a major role. The dismissal caused significant backlash across Ukraine, resulting in a series of protests and resignations by others in government and military in the immediate aftermath. As a result of the protests, Zelenskyy dismissed Oleksandr Syrskyi as Commander-in-Chief of the Armed Forces of Ukraine on 21 July. Since assuming the position as Minister of Defence in January 2026, Fedorov had been popular among Ukrainian soldiers and the public for what was deemed as his effective implementation of new cyber and drone warfare policy, and other policies combatting government bureaucracy. His beliefs, however, often clashed with others in political and military leadership, including Oleksandr Syrskyi, the Commander-in-Chief of the Armed Forces of Ukraine. Their differences grew to a point where the two allegedly would only cooperate under the mediation of Zelenskyy. Reportedly pressured to end tensions, Zelenskyy unexpectedly dismissed Fedorov on 15 July, replacing him with Major-General Yevhenii Khmara as the acting minister until a replacement could be appointed. In response to the decision, protests took place across several Ukrainian cities in support of Fedorov, including in the capital Kyiv, where over a thousand gathered near the Office of the President of Ukraine demanding Fedorov's return. These protests were sometimes called a Cardboard Maidan, a term also used for the protests to preserve the independence of anti-corruption agencies the previous year. Pavlo Yelizarov, the Deputy Commander of the Ukrainian Air Force, and other Ukrainian officials resigned from their positions the following day in solidarity. Statements in support of Fedorov were made by several politicians including Ukrainian parliament member Yaroslav Yurchyshyn, EU commissioner Andrius Kubilius, former US ambassador Michael McFaul, and other political analysts and activists. On 21 July, Zelenskyy also dismissed Syrskyi, replacing him with Joint Forces Commander Mykhailo Drapatyi; while protesters hailed this as a step forward, they kept demanding the reinstatement of Fedorov to the Ministry of Defence. On 18 August, Zelenskyy formally nominated Yevhenii Khmara as defence minister, and the Verkhovna Rada confirmed this appointment the next day. After Khmara's nomination but before his appointment, Fedorov released a sudden video calling for wartime elections in Ukraine; elections have been suspended since the 2022 Russian invasion due to martial law. The call for new elections was rejected by a main protest organiser and many Ukrainian politicians, and the protests subsequently ended. Zelenskyy also rejected wartime elections in remarks several days later."
+  },
+  {
+   "content": "On 21 July 2026, Oleksandr Syrskyi was dismissed as Commander-in-Chief of the Armed Forces of Ukraine. \n\nFINAL: Oleksandr Syrskyi",
+   "role": "assistant"
+  }
+ ]
+}

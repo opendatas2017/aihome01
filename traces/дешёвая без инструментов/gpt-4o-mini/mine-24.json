@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-24",
+  "source": "fresh",
+  "question": "Which heavy-lift launch vehicle did Blue Origin successfully launch on its first attempt on January 16, 2025?",
+  "answer": "New Glenn",
+  "evidence": "January 16 – Blue Origin successfully launches its heavy-lift launch vehicle, New Glenn, on its first attempt, though fails to land its first stage booster as intended.",
+  "page": "2025",
+  "url": "https://en.wikipedia.org/wiki/2025"
+ },
+ "answer": "FINAL: New Glenn",
+ "parsed": "New Glenn",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

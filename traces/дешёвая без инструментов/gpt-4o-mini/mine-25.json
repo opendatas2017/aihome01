@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-25",
+  "source": "fresh",
+  "question": "Which team won Super Bowl LIX on February 9, 2025?",
+  "answer": "Philadelphia Eagles",
+  "evidence": "9 | American football | Super Bowl LIX | Domestic | Philadelphia Eagles",
+  "page": "2025 in sports",
+  "url": "https://en.wikipedia.org/wiki/2025_in_sports"
+ },
+ "answer": "FINAL: Unknown",
+ "parsed": "Unknown",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

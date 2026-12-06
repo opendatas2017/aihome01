@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-16",
+  "source": "fresh",
+  "question": "Which country completed synchronization of its power grids with continental Europe on February 9, 2025, together with the other Baltic states?",
+  "answer": "The Baltic states",
+  "evidence": "February 9 – The Baltic states complete synchronization of their power grids with continental Europe's grid, disconnecting from Russia's grid.",
+  "page": "2025",
+  "url": "https://en.wikipedia.org/wiki/2025"
+ },
+ "answer": "FINAL: Lithuania",
+ "parsed": "Lithuania",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

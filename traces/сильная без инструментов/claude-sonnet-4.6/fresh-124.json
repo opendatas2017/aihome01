@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-124",
+  "source": "fresh",
+  "question": "What city in Germany experienced a nightclub fire in March 2026?",
+  "answer": "Kehl",
+  "evidence": "29 March – A nightclub burns down in Kehl, Baden-Württemberg. All 750 people inside are evacuated, three of whom are treated for shock.",
+  "page": "2026 in Germany",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Germany"
+ },
+ "answer": "FINAL: I can’t verify the city.",
+ "parsed": "I can’t verify the city.",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

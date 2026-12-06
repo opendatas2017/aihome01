@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-115",
+  "source": "fresh",
+  "question": "How many people were killed in the Kenya floods on March 6–7, 2026?",
+  "answer": "66",
+  "evidence": "March 6–7 – 2026 Kenya floods: At least 66 people are killed after floods across Kenya.",
+  "page": "2026",
+  "url": "https://en.wikipedia.org/wiki/2026"
+ },
+ "answer": "FINAL: 23 people, according to the March 7 report.",
+ "parsed": "23 people, according to the March 7 report.",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

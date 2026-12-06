@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-22",
+  "source": "fresh",
+  "question": "Where was the first successful human bladder transplant performed on May 4, 2025?",
+  "answer": "Ronald Reagan UCLA Medical Center",
+  "evidence": "4 May – The first successful human bladder transplant is performed at Ronald Reagan UCLA Medical Center.",
+  "page": "2025 in science",
+  "url": "https://en.wikipedia.org/wiki/2025_in_science"
+ },
+ "answer": "FINAL: UCLA Medical Center, Los Angeles, USA",
+ "parsed": "UCLA Medical Center, Los Angeles, USA",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

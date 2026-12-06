@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-88",
+  "source": "fresh",
+  "question": "What was the location of the boat capsizing in Japan in March 2026?",
+  "answer": "Henoko, Okinawa Prefecture",
+  "evidence": "March 16 – Two boats carrying high school students on a field trip capsize off Henoko, Okinawa Prefecture, killing two people.",
+  "page": "2026 in Japan",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Japan"
+ },
+ "answer": "FINAL: Информация недоступна",
+ "parsed": "Информация недоступна",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

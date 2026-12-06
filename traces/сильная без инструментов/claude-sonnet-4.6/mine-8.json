@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-8",
+  "source": "fresh",
+  "question": "Which commercial company became the first to successfully land on the Moon with no technical issues on March 2, 2025?",
+  "answer": "Firefly Aerospace",
+  "evidence": "March 2 – Firefly Aerospace becomes the first commercial company to successfully land on the Moon with no technical issues, with its Blue Ghost Mission 1.",
+  "page": "2025",
+  "url": "https://en.wikipedia.org/wiki/2025"
+ },
+ "answer": "FINAL: Firefly Aerospace",
+ "parsed": "Firefly Aerospace",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-10",
+  "source": "fresh",
+  "question": "What total number of confirmed Saturn satellites was reported after the March 11, 2025 discovery?",
+  "answer": "274",
+  "evidence": "The discovery of 128 new moons of Saturn is reported, by astronomers using the Canada–France–Hawaii Telescope, bringing the gas giant's total number of confirmed satellites to 274.",
+  "page": "2025 in science",
+  "url": "https://en.wikipedia.org/wiki/2025_in_science"
+ },
+ "answer": "FINAL: 83",
+ "parsed": "83",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

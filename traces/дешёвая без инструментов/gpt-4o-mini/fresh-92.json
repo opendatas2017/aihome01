@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-92",
+  "source": "fresh",
+  "question": "Who returns to office as Sinaloa governor on August 21, 2026 in Mexico?",
+  "answer": "Rubén Rocha Moya",
+  "evidence": "21 August – Sinaloa governor Rubén Rocha Moya, on a leave of absence since May following accusations of ties to organized crime, returns to office.",
+  "page": "2026 in Mexico",
+  "url": "https://en.wikipedia.org/wiki/2026_in_Mexico"
+ },
+ "answer": "FINAL: Rubén Rocha Moya",
+ "parsed": "Rubén Rocha Moya",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

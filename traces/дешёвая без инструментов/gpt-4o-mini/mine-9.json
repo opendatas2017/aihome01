@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-9",
+  "source": "fresh",
+  "question": "How many new moons of Saturn were confirmed on March 11, 2025?",
+  "answer": "128",
+  "evidence": "11 March: 128 new moons of Saturn are confirmed.",
+  "page": "2025 in science",
+  "url": "https://en.wikipedia.org/wiki/2025_in_science"
+ },
+ "answer": "FINAL: Unknown",
+ "parsed": "Unknown",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

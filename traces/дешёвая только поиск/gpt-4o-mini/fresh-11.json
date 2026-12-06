@@ -1,0 +1,167 @@
+{
+ "task": {
+  "id": "fresh-11",
+  "source": "fresh",
+  "question": "What was the title of the art exhibition at Fondazione Prada in Venice from May 9 to May 23, 2026?",
+  "answer": "Helter Skelter",
+  "evidence": "May 9 until May 23 – Helter Skelter: Arthur Jafa and Richard Prince at Fondazione Prada in Venice.",
+  "page": "2026 in art",
+  "url": "https://en.wikipedia.org/wiki/2026_in_art"
+ },
+ "answer": "К сожалению, у меня нет информации о конкретном названии выставки, проходившей в Fondazione Prada в Венеции с 9 по 23 мая 2026 года, поскольку мои данные заканчиваются на октябре 2023 года, и инструменты для поиска недоступны. \n\nFINAL: <недоступно>",
+ "parsed": "<недоступно>",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 9,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Сначала найди статью через web_search или ddg_search, затем при необходимости читай тело статьи через page_find(title, keywords). Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для фактов — короткая фраза дословно как в источнике."
+  },
+  {
+   "role": "user",
+   "content": "What was the title of the art exhibition at Fondazione Prada in Venice from May 9 to May 23, 2026?"
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"art exhibition Fondazione Prada Venice May 9 to May 23 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_mAEnPbJohRLaWBnwFdTwgojs",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_mAEnPbJohRLaWBnwFdTwgojs",
+   "content": "[2026 in art] (en.wikipedia.org) Significant events relating to the year 2026 in art are listed below."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"2026 in art\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_6HmvU02cHDzk7gbRmGQE1ROt",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6HmvU02cHDzk7gbRmGQE1ROt",
+   "content": "[2026 in art] (en.wikipedia.org) Significant events relating to the year 2026 in art are listed below."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Fondazione Prada exhibition May 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_QsOKZFpC02rfVWjKU619V3yQ",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_QsOKZFpC02rfVWjKU619V3yQ",
+   "content": "[Bouchra] (en.wikipedia.org) Bouchra (French pronunciation: [buʃ.ra]), originally titled For Aicha, is a 2024 adult animated art drama film directed, written by, and starring Meriem Bennani and Orian Barki. Commissioned by Milan's Fondazione Prada and animated on the Blender platform, it is the first feature film directed by Bennani and Barki. Bennani voices the titular character—a lesbian Moroccan canid in Brooklyn, New York City—in a semi-autobiographical account which chronicles her personal and sexual exploration amid a series of telephone calls with her Casablanca mother. The film is set in the same universe as 2 Lizards, a web series helmed by Bennani and Barki during the COVID-19 pandemic. Production lasted for two years as part of an art exhibition Bennani created for Prada's hometown facility, and involved nearly 20 crew members in New York. Live-action footage was used for the backgrounds, while Bouchra and Aicha's on-screen conversations—added in the later stages of production—were based on Bennani's actual recordings. Several other members of the 2 Lizards team returned for the follow-up, among them composer Flavien Berger. Amid creative struggles and script rewrites, Bennani sought to conceive a story that would resonate with both Western and Middle Eastern audiences. Bouchra debuted at the Prada premises under its original name, For Aicha, on 31 October 2024. Through a retitled and re-edited version, the film made its festival debut in Toronto and New York's 2025 editions, marking Bennani's first appearance at those venues in three years. It became the first animated work nominated for Toronto's Platform Prize, an honour that Ukrainian live-action candidate To the Victory! ultimately won. A month afterward, it received the Gold Q-Hugo at the Chicago International Film Festival's LGBTQ+-oriented OutLook program. The film was released by Film Movement in the U.S. (via international sales company Lucky Number) on 26 June 2026. Critics positively reviewed Bouchra, with many of them commenting on its cultural and LGBTQ+ themes, psychological motifs, blending of reality and filmed fiction, and its styles of animation and narrative. Several compared it to Disney's 2016 feature Zootopia and the works of Richard Linklater, but criticized the quality of the CGI and noted that the metafictional structure might be difficult to follow. The film was met with enthusiasm across its festival screenings and gained popularity with the furry userbase of the Letterboxd site."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Fondazione Prada exhibition May 2026 title\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_3g2FH22Zke7ugu8TJP2UrS8W",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3g2FH22Zke7ugu8TJP2UrS8W",
+   "content": "[Bouchra] (en.wikipedia.org) Bouchra (French pronunciation: [buʃ.ra]), originally titled For Aicha, is a 2024 adult animated art drama film directed, written by, and starring Meriem Bennani and Orian Barki. Commissioned by Milan's Fondazione Prada and animated on the Blender platform, it is the first feature film directed by Bennani and Barki. Bennani voices the titular character—a lesbian Moroccan canid in Brooklyn, New York City—in a semi-autobiographical account which chronicles her personal and sexual exploration amid a series of telephone calls with her Casablanca mother. The film is set in the same universe as 2 Lizards, a web series helmed by Bennani and Barki during the COVID-19 pandemic. Production lasted for two years as part of an art exhibition Bennani created for Prada's hometown facility, and involved nearly 20 crew members in New York. Live-action footage was used for the backgrounds, while Bouchra and Aicha's on-screen conversations—added in the later stages of production—were based on Bennani's actual recordings. Several other members of the 2 Lizards team returned for the follow-up, among them composer Flavien Berger. Amid creative struggles and script rewrites, Bennani sought to conceive a story that would resonate with both Western and Middle Eastern audiences. Bouchra debuted at the Prada premises under its original name, For Aicha, on 31 October 2024. Through a retitled and re-edited version, the film made its festival debut in Toronto and New York's 2025 editions, marking Bennani's first appearance at those venues in three years. It became the first animated work nominated for Toronto's Platform Prize, an honour that Ukrainian live-action candidate To the Victory! ultimately won. A month afterward, it received the Gold Q-Hugo at the Chicago International Film Festival's LGBTQ+-oriented OutLook program. The film was released by Film Movement in the U.S. (via international sales company Lucky Number) on 26 June 2026. Critics positively reviewed Bouchra, with many of them commenting on its cultural and LGBTQ+ themes, psychological motifs, blending of reality and filmed fiction, and its styles of animation and narrative. Several compared it to Disney's 2016 feature Zootopia and the works of Richard Linklater, but criticized the quality of the CGI and noted that the metafictional structure might be difficult to follow. The film was met with enthusiasm across its festival screenings and gained popularity with the furry userbase of the Letterboxd site."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Fondazione Prada Venice exhibition May 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_FiHiO9isuKbFMyzMzPSIfzIn",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_FiHiO9isuKbFMyzMzPSIfzIn",
+   "content": "[2026 in art] (en.wikipedia.org) Significant events relating to the year 2026 in art are listed below."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Fondazione Prada exhibition schedule 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_b51oJB26T0UqxtETz7y1ginf",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_b51oJB26T0UqxtETz7y1ginf",
+   "content": "[2026 in art] (en.wikipedia.org) Significant events relating to the year 2026 in art are listed below."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"art exhibitions Fondazione Prada May 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_66XDLiqLmKSpwVqjc74HtOp4",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_66XDLiqLmKSpwVqjc74HtOp4",
+   "content": "[2026 in art] (en.wikipedia.org) Significant events relating to the year 2026 in art are listed below."
+  },
+  {
+   "role": "user",
+   "content": "Инструменты больше недоступны. Ответь по тому, что уже известно, последней строкой FINAL: <ответ>."
+  },
+  {
+   "content": "К сожалению, у меня нет информации о конкретном названии выставки, проходившей в Fondazione Prada в Венеции с 9 по 23 мая 2026 года, поскольку мои данные заканчиваются на октябре 2023 года, и инструменты для поиска недоступны. \n\nFINAL: <недоступно>",
+   "role": "assistant"
+  }
+ ]
+}

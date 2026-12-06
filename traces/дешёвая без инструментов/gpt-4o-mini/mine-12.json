@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-12",
+  "source": "fresh",
+  "question": "How long did the WEST tokamak in France maintain plasma on February 12, 2025?",
+  "answer": "1,337 seconds",
+  "evidence": "12 February – The WEST tokamak in France is reported to have maintained plasma for 1,337 seconds, a new world record duration for nuclear fusion and 25% longer than a similar effort by China the previous month.",
+  "page": "2025 in science",
+  "url": "https://en.wikipedia.org/wiki/2025_in_science"
+ },
+ "answer": "FINAL: Unknown",
+ "parsed": "Unknown",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

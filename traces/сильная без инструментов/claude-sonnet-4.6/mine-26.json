@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-26",
+  "source": "fresh",
+  "question": "Who won the 2025 Daytona 500 on February 16, 2025?",
+  "answer": "William Byron",
+  "evidence": "16 | Stock car racing | 2025 Daytona 500 | Domestic | William Byron (Hendrick Motorsports)",
+  "page": "2025 in sports",
+  "url": "https://en.wikipedia.org/wiki/2025_in_sports"
+ },
+ "answer": "FINAL: William Byron",
+ "parsed": "William Byron",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

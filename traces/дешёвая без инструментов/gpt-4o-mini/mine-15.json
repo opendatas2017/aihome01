@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-15",
+  "source": "fresh",
+  "question": "Which currency replaced the Netherlands Antillean guilder for Curaçao and Sint Maarten on March 31, 2025?",
+  "answer": "Caribbean guilder",
+  "evidence": "March 31 – The Caribbean guilder is introduced, replacing the Netherlands Antillean guilder as the currency for Curaçao and Sint Maarten.",
+  "page": "2025",
+  "url": "https://en.wikipedia.org/wiki/2025"
+ },
+ "answer": "FINAL: Caribbean guilder",
+ "parsed": "Caribbean guilder",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

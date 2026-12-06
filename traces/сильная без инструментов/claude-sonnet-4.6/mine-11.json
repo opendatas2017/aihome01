@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "mine-11",
+  "source": "fresh",
+  "question": "What quantum chip did Microsoft unveil on February 19, 2025?",
+  "answer": "Majorana 1",
+  "evidence": "19 February – Microsoft unveils Majorana 1, a quantum chip powered by its new topological core architecture that it hopes will enable quantum computers capable of solving meaningful industrial-scale problems.",
+  "page": "2025 in science",
+  "url": "https://en.wikipedia.org/wiki/2025_in_science"
+ },
+ "answer": "FINAL: Majorana 1",
+ "parsed": "Majorana 1",
+ "correct": true,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}

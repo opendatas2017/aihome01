@@ -1,0 +1,17 @@
+{
+ "task": {
+  "id": "fresh-61",
+  "source": "fresh",
+  "question": "How many people were killed in the Daejeon factory fire in March 2026?",
+  "answer": "Fourteen",
+  "evidence": "20 March – Fourteen people are killed in a fire at a car parts factory in Daejeon.",
+  "page": "2026 in South Korea",
+  "url": "https://en.wikipedia.org/wiki/2026_in_South_Korea"
+ },
+ "answer": "FINAL: Unknown",
+ "parsed": "Unknown",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 1,
+ "messages": []
+}
