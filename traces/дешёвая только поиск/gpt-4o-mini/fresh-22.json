@@ -1,0 +1,167 @@
+{
+ "task": {
+  "id": "fresh-22",
+  "source": "fresh",
+  "question": "In animation, what is the name of the indie animated series created by Matt Braly that was fully funded on March 17, 2026?",
+  "answer": "Clara and the Below",
+  "evidence": "March 17: The Kickstarter campaign for Amphibia creator Matt Braly's indie animated series Clara and the Below was fully funded within 15 minutes of launching.",
+  "page": "2026 in animation",
+  "url": "https://en.wikipedia.org/wiki/2026_in_animation"
+ },
+ "answer": "Я не нашел информации о независимом анимационном сериале, созданном Мэттом Брали, который был полностью профинансирован 17 марта 2026 года. Известно, что он является создателем и исполнительным продюсером анимационного сериала \"Amphibia\". \n\nFINAL: Нет доступной информации о проекте.",
+ "parsed": "Нет доступной информации о проекте.",
+ "correct": false,
+ "cost": 0.0,
+ "steps": 9,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ты решаешь задачи. Если нужно посчитать или найти факт, вызывай инструменты, а не угадывай. Сначала найди статью через web_search или ddg_search, затем при необходимости читай тело статьи через page_find(title, keywords). Когда ответ готов, напиши его последней строкой в формате FINAL: <ответ>. Для числовых задач в FINAL только число, для фактов — короткая фраза дословно как в источнике."
+  },
+  {
+   "role": "user",
+   "content": "In animation, what is the name of the indie animated series created by Matt Braly that was fully funded on March 17, 2026?"
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"indie animated series created by Matt Braly\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_UeH22t86Rv68zK12ysVwYboP",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_UeH22t86Rv68zK12ysVwYboP",
+   "content": "[Matt Braly] (en.wikipedia.org) Matthew Benjakarn Braly (born November 8, 1988) is a Thai-American animator, storyboard artist, writer, and director. He is best known as the creator and executive producer of the Disney Channel animated series Amphibia. He also worked as a director on Gravity Falls and Big City Greens."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Matt Braly new animated series 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_T2nDfZ3ez2j7MAxjVjUUGIkG",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_T2nDfZ3ez2j7MAxjVjUUGIkG",
+   "content": "[Matt Braly] (en.wikipedia.org) Matthew Benjakarn Braly (born November 8, 1988) is a Thai-American animator, storyboard artist, writer, and director. He is best known as the creator and executive producer of the Disney Channel animated series Amphibia. He also worked as a director on Gravity Falls and Big City Greens."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Matt Braly new animated series fully funded March 17 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_DYLLCUuC8o0BTpU3oqZWyLQm",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_DYLLCUuC8o0BTpU3oqZWyLQm",
+   "content": "[Matt Braly] (en.wikipedia.org) Matthew Benjakarn Braly (born November 8, 1988) is a Thai-American animator, storyboard artist, writer, and director. He is best known as the creator and executive producer of the Disney Channel animated series Amphibia. He also worked as a director on Gravity Falls and Big City Greens."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Matt Braly indie series 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_A8azagdnipYvJoC66rWRwWuc",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_A8azagdnipYvJoC66rWRwWuc",
+   "content": "[Matt Braly] (en.wikipedia.org) Matthew Benjakarn Braly (born November 8, 1988) is a Thai-American animator, storyboard artist, writer, and director. He is best known as the creator and executive producer of the Disney Channel animated series Amphibia. He also worked as a director on Gravity Falls and Big City Greens."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Matt Braly new series 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_dz8gUZw4xqcmN4a9TaU9jga8",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_dz8gUZw4xqcmN4a9TaU9jga8",
+   "content": "[Matt Braly] (en.wikipedia.org) Matthew Benjakarn Braly (born November 8, 1988) is a Thai-American animator, storyboard artist, writer, and director. He is best known as the creator and executive producer of the Disney Channel animated series Amphibia. He also worked as a director on Gravity Falls and Big City Greens."
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Mat Braly animated series Lele Pons 2026\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_ahDVClIkILvJC3AdoWw5O37f",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_ahDVClIkILvJC3AdoWw5O37f",
+   "content": "No data"
+  },
+  {
+   "content": null,
+   "role": "assistant",
+   "tool_calls": [
+    {
+     "function": {
+      "arguments": "{\"query\":\"Matt Braly upcoming animated series\",\"lang\":\"en\"}",
+      "name": "web_search"
+     },
+     "id": "call_LEBDxlfKn40V7pORnRLXJdGC",
+     "type": "function"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_LEBDxlfKn40V7pORnRLXJdGC",
+   "content": "[Rebecca Sugar] (en.wikipedia.org) Rebecca Sugar (born July 9, 1987) is an American animator, storyboard artist, screenwriter, producer, director, and musician. A pioneer of LGBTQ representation in children's television, she is best known for being the creator of the Cartoon Network series Steven Universe, making her the first non-binary person to independently create a series for the network; prior to coming out as non-binary, Sugar was described as the first woman to do so. Prior to the premiere of Steven Universe in 2013, Sugar was a writer and storyboard artist on the animated television series Adventure Time. Her work on the two series has earned her seven Primetime Emmy Award nominations in total. Sugar is bisexual, non-binary, and genderqueer, using both she/her and they/them pronouns. Sugar's queerness has served as an inspiration for her to stress the importance of LGBT representation in the arts, especially in children's entertainment."
+  },
+  {
+   "role": "user",
+   "content": "Инструменты больше недоступны. Ответь по тому, что уже известно, последней строкой FINAL: <ответ>."
+  },
+  {
+   "content": "Я не нашел информации о независимом анимационном сериале, созданном Мэттом Брали, который был полностью профинансирован 17 марта 2026 года. Известно, что он является создателем и исполнительным продюсером анимационного сериала \"Amphibia\". \n\nFINAL: Нет доступной информации о проекте.",
+   "role": "assistant"
+  }
+ ]
+}
